@@ -3,10 +3,10 @@
 $UptimeRobotApiKey = $env:UPTIMEROBOT_API_KEY
 $SendGridApiKey    = $env:SENDGRID_API_KEY
 
-$FromEmail = "itdonotreply@ehs.com"
+$FromEmail = "sender@test.com"
 
 $ToEmails = @(
-    "aobrien@ehs.com"
+    "reciever@test.com"
 )
 
 $SlaTarget = 99.9
