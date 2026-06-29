@@ -1,39 +1,39 @@
 ﻿# utr-selected-monthly-report.ps1
-#"797803012","Accelerate"
-#"799598911","Chemical Management"
-#"797977757","Contractor Compliance"
-#"796951488","Control Of Work"
-#"797698516","EHS Safety"
-#"798752479","Risk"
-#"800579545","Training & Learning"
-#"802103996","eSuite"
-#"802135579","Industrial Ergo"
-#"802373995","Industrial Hygiene"
-#"803358931","Accelerate OpRisk"
-#"803358957","Accelerate OpRisk-EU"
+#"123456789","Test Site 1"
+#"123456789","Test Site 2"
+#"123456789","Test Site 3"
+#"123456789","Test Site 4"
+#"123456789","Test Site 5"
+#"123456789","Test Site 6"
+#"123456789","Test Site 7"
+#"123456789","Test Site 8"
+#"123456789","Test Site 9"
+#"123456789","Test Site 10"
+#"123456789","Test Site 11"
+#"123456789","Test Site 12"
 
 $UptimeRobotApiKey = $env:UPTIMEROBOT_API_KEY
 $SendGridApiKey    = $env:SENDGRID_API_KEY
 
-$FromEmail = "itdonotreply@ehs.com"
+$FromEmail = "sender@test.com"
 
 $ToEmails = @(
-    "aobrien@ehs.com"
+    "reciever@test.com"
 )
 
 $SelectedMonitorIds = @(
-    "797803012",
-    "799598911",
-    "797977757",
-    "796951488",
-    "797698516",
-    "798752479",
-    "800579545",
-    "802103996",
-    "802135579",
-    "802373995",
-    "803358931",
-    "803358957"
+    "123456789",
+    "123456789",
+    "123456789",
+    "123456789",
+    "123456789",
+    "123456789",
+    "123456789",
+    "123456789",
+    "123456789",
+    "123456789",
+    "123456789",
+    "123456789"
 )
 
 $ReportFolder = "C:\Temp\UptimeRobotReports"
