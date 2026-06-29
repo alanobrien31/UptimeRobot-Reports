@@ -44,10 +44,10 @@ Each report script contains configuration values near the top of the file.
 ### Email settings
 
 ```powershell
-$FromEmail = "itdonotreply@ehs.com"
+$FromEmail = "sender@test.com"
 
 $ToEmails = @(
-    "aobrien@ehs.com"
+    "reciever@test.com"
 )
 ```
 
@@ -67,8 +67,8 @@ The scripts create this folder automatically if it does not already exist.
 
 ```powershell
 $SelectedMonitorIds = @(
-    "797803012",
-    "799598911"
+    "123456789",
+    "987654321"
 )
 ```
 
